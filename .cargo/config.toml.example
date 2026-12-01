@@ -1,0 +1,7 @@
+# 复制为 .cargo/config.toml 后，把路径改成本机 Android NDK r27 的实际位置。
+# Windows 路径请使用双反斜杠或正斜杠。
+
+[target.aarch64-linux-android]
+ar = "C:/Android/Sdk/android-ndk-r27/toolchains/llvm/prebuilt/windows-x86_64/bin/llvm-ar.exe"
+linker = "C:/Android/Sdk/android-ndk-r27/toolchains/llvm/prebuilt/windows-x86_64/bin/aarch64-linux-android21-clang.cmd"
+rustflags = ["-C", "link-arg=--target=aarch64-linux-android21"]

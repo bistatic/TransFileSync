@@ -1,0 +1,25 @@
+[package]
+name = "filetrans-core"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+crate-type = ["lib", "cdylib", "staticlib"]
+name = "filetrans_core"
+
+[dependencies]
+iroh.workspace = true
+iroh-tickets.workspace = true
+iroh-gossip.workspace = true
+tokio.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+bytes.workspace = true
+log = "0.4"
+serde.workspace = true
+serde_json.workspace = true
+postcard.workspace = true
+serde_byte_array.workspace = true
+n0-future.workspace = true
+blake3.workspace = true

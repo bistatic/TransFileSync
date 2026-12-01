@@ -1,0 +1,28 @@
+# Rust
+/target/
+**/target/
+
+# Node / frontend
+node_modules/
+windows/dist/
+
+# Tauri generated
+windows/src-tauri/gen/
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/app/src/main/jniLibs/*/lib*.so
+
+# Local machine paths
+.cargo/config.toml
+
+# Build output
+dist-portable/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
