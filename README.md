@@ -48,7 +48,7 @@
 
 ## 下载
 
-前往 [Releases](../../releases) 页面下载：
+前往 [Releases](https://github.com/bistatic/TransFileSync/releases) 页面下载：
 
 - `TransFileSync.exe` —— Windows 便携版，双击即可运行
 - `TransFileSync.apk` —— Android 安装包
@@ -179,4 +179,4 @@ gradlew.bat :app:assembleDebug
 
 ## English Summary
 
-TransFileSync is a cross-platform peer-to-peer file transfer and instant messaging app built on [iroh](https://github.com/n0-computer/iroh). Windows (Tauri 2 + Vue 3) and Android (Jetpack Compose) share a single Rust core: direct QUIC connections with relay fallback, multi-file and folder transfer with CRC32 verification, one-to-one and gossip-based group chat, a friends list with presence, and a remote shared-directory browser with download support. Builds are published on the [Releases](../../releases) page.
+TransFileSync is a cross-platform peer-to-peer file transfer and instant messaging app built on [iroh](https://github.com/n0-computer/iroh). Windows (Tauri 2 + Vue 3) and Android (Jetpack Compose) share a single Rust core: direct QUIC connections with relay fallback, multi-file and folder transfer with CRC32 verification, one-to-one and gossip-based group chat, a friends list with presence, and a remote shared-directory browser with download support. Builds are published on the [Releases](https://github.com/bistatic/TransFileSync/releases) page.
